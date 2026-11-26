@@ -10,6 +10,18 @@ A1Z-T is an isomorphic teleoperation device designed for robotic-arm data collec
 
 Single-arm and dual-arm teleoperation for A1Z-T and A1Z. Dual-arm mode runs the two arms in independent threads.
 
+## Table of Contents
+
+- [Install](#install)
+  - [venv](#venv)
+  - [Conda](#conda)
+- [Set up devices](#set-up-devices)
+  - [Single arm without port binding](#single-arm-without-port-binding)
+  - [Bind stable names for one or two arms](#bind-stable-names-for-one-or-two-arms)
+- [Try Teleoperation](#try-teleoperation)
+- [Device checks](#device-checks)
+- [License](#license)
+
 ## Install
 
 Requires Ubuntu 22.04 and CPython 3.11.
